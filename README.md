@@ -5,3 +5,6 @@
 ## How to Run
 
 From this folder:
+
+```text
+python3 customers.py
